@@ -67,16 +67,16 @@ And with every turn a conversation can take:
 ```mermaid
 flowchart TD
   A(["Customer asks a question"]) --> B["Jobab reads the question"]
-  B --> C{"Is the answer in the<br/>shop's list or rules?"}
-  C -- "Yes" --> D["Reply with price,<br/>stock and delivery"]
-  C -- "No" --> K["A person from the<br/>team replies"]
+  B --> C{"Is the answer in the shop's list or rules?"}
+  C -- "Yes" --> D["Reply with price, stock and delivery"]
+  C -- "No" --> K["A person from the team replies"]
   D --> E{"Wants to buy?"}
   E -- "Another question" --> B
   E -- "Yes" --> F["Full bill is shown"]
   F --> G{"Customer agrees?"}
   G -- "Not yet" --> B
-  G -- "Yes" --> H["Order is written,<br/>number is given"]
-  H --> I(["Team is told and<br/>calls to confirm"])
+  G -- "Yes" --> H["Order is written, number is given"]
+  H --> I(["Team is told and calls to confirm"])
   classDef step fill:#EAF8FD,stroke:#0DB9E8,color:#0C1330
   classDef ask fill:#FFFDF3,stroke:#FFB020,color:#0C1330
   classDef person fill:#191928,stroke:#191928,color:#FFFFFF

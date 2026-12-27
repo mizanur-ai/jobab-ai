@@ -11,7 +11,6 @@
 
 <p align="center">
   <a href="https://jobabai.com/bn"><img src="assets/branding/button-website-bn.png" alt="ওয়েবসাইট দেখুন" height="46"></a>
-  &nbsp;
   <a href="https://jobabai.com/bn/demo"><img src="assets/branding/button-demo-bn.png" alt="ডেমো চালিয়ে দেখুন" height="46"></a>
 </p>
 
@@ -66,26 +65,8 @@
 4. **গ্রাহক বিল দেখে রাজি হন।** অর্ডার লেখা হয় তার পরেই।
 5. **টিম খবর পায়**, আর প্যাক করার আগে ফোনে নিশ্চিত হয়ে নেয়।
 
-```mermaid
-flowchart TD
-  A(["গ্রাহক প্রশ্ন করেন"]) --> B["জবাব প্রশ্নটা বোঝে"]
-  B --> C{"দোকানের তালিকা বা<br/>নিয়মে উত্তর আছে?"}
-  C -- "হ্যাঁ" --> D["দাম, স্টক আর ডেলিভারি<br/>জানিয়ে উত্তর"]
-  C -- "না" --> K["টিমের একজন<br/>উত্তর দেন"]
-  D --> E{"কিনতে চান?"}
-  E -- "আরেকটা প্রশ্ন" --> B
-  E -- "হ্যাঁ" --> F["পুরো বিল দেখায়"]
-  F --> G{"গ্রাহক রাজি?"}
-  G -- "এখনো না" --> B
-  G -- "হ্যাঁ" --> H["অর্ডার লেখে,<br/>নম্বর দেয়"]
-  H --> I(["টিম খবর পায়,<br/>ফোনে নিশ্চিত করে"])
-  classDef step fill:#EAF8FD,stroke:#0DB9E8,color:#0C1330
-  classDef ask fill:#FFFDF3,stroke:#FFB020,color:#0C1330
-  classDef person fill:#191928,stroke:#191928,color:#FFFFFF
-  class A,B,D,F,H step
-  class C,E,G ask
-  class K,I person
-```
+<p align="center"><img src="assets/diagrams/how-it-works-bn.webp" alt="ছয়টা ধাপ: গ্রাহক লেখেন, জবাব প্রশ্ন বোঝে, তালিকা দেখে, গ্রাহক উত্তর পান, অর্ডার লেখা হয়, টিম জানতে পারে। তালিকায় উত্তর না থাকলে টিমকে ডাকে।" width="860"></p>
+<p align="center"><sub>একটা মেসেজের পরে যা যা হয়। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></p>
 
 প্রথম কথা থেকে নিশ্চিত অর্ডার পর্যন্ত বারোটা ধাপ: [জবাব AI কীভাবে কাজ করে](docs/bn/how-it-works.md)
 

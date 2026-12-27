@@ -11,7 +11,6 @@
 
 <p align="center">
   <a href="https://jobabai.com/en"><img src="assets/branding/button-website-en.png" alt="Visit the website" height="46"></a>
-  &nbsp;
   <a href="https://jobabai.com/en/demo"><img src="assets/branding/button-demo-en.png" alt="Try the demo" height="46"></a>
 </p>
 
@@ -66,26 +65,8 @@
 4. **The customer sees the bill and says yes.** Only then is the order written.
 5. **Your team hears of it** and calls to confirm before anything is packed.
 
-```mermaid
-flowchart TD
-  A(["Customer asks a question"]) --> B["Jobab reads the question"]
-  B --> C{"Is the answer in the<br/>shop's list or rules?"}
-  C -- "Yes" --> D["Reply with price,<br/>stock and delivery"]
-  C -- "No" --> K["A person from the<br/>team replies"]
-  D --> E{"Wants to buy?"}
-  E -- "Another question" --> B
-  E -- "Yes" --> F["Full bill is shown"]
-  F --> G{"Customer agrees?"}
-  G -- "Not yet" --> B
-  G -- "Yes" --> H["Order is written,<br/>number is given"]
-  H --> I(["Team is told and<br/>calls to confirm"])
-  classDef step fill:#EAF8FD,stroke:#0DB9E8,color:#0C1330
-  classDef ask fill:#FFFDF3,stroke:#FFB020,color:#0C1330
-  classDef person fill:#191928,stroke:#191928,color:#FFFFFF
-  class A,B,D,F,H step
-  class C,E,G ask
-  class K,I person
-```
+<p align="center"><img src="assets/diagrams/how-it-works-en.webp" alt="Six stops: a customer writes, Jobab reads the question, looks at the product list, the customer gets a reply, the order is written, the team knows. If the answer is not in the list, the team is called." width="860"></p>
+<p align="center"><sub>What happens after one message. <i>Demo with sample data.</i></sub></p>
 
 All twelve steps, from the first talk to the confirmed order: [How Jobab AI works](docs/en/how-it-works.md)
 
