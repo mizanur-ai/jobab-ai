@@ -14,7 +14,7 @@ Play the customer in the [demo](https://jobabai.com/en/demo) first. Then [regist
 
 ### What does it cost?
 
-Prices have not been announced. The [pricing page](https://jobabai.com/en/pricing) already compares what each plan includes.
+The [pricing page](https://jobabai.com/en/pricing) has the price of each plan and what it includes.
 
 ### What should I prepare?
 

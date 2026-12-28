@@ -17,7 +17,7 @@ All pictures were taken in a browser from our own website, jobabai.com. The scre
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="../../assets/screenshots/en/phone.webp"><img src="../../assets/screenshots/en/phone.webp" alt="On a phone: The website, the chat and the dashboard on a phone, by day and by night."></a><br><sub><b>On a phone.</b> The website, the chat and the dashboard on a phone, by day and by night. <i>Demo with sample data.</i></sub></td>
-<td width="50%" valign="top"><a href="../../assets/screenshots/en/plans.webp"><img src="../../assets/screenshots/en/plans.webp" alt="Plans: The pricing page compares what each plan includes. Prices have not been announced."></a><br><sub><b>Plans.</b> The pricing page compares what each plan includes. Prices have not been announced.</sub></td>
+<td width="50%" valign="top"><a href="../../assets/screenshots/en/plans.webp"><img src="../../assets/screenshots/en/plans.webp" alt="Plans: The pricing page shows what each plan costs, for one month up to a year, and compares what it includes."></a><br><sub><b>Plans.</b> The pricing page shows what each plan costs, for one month up to a year, and compares what it includes.</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="../../assets/screenshots/en/contact.webp"><img src="../../assets/screenshots/en/contact.webp" alt="Registering interest: Where a business begins: a short form about what it sells and where."></a><br><sub><b>Registering interest.</b> Where a business begins: a short form about what it sells and where.</sub></td>

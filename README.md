@@ -184,7 +184,7 @@ Play the customer in the [demo](https://jobabai.com/en/demo) first. Then [regist
 <details>
 <summary><b>What does it cost?</b></summary>
 
-Prices have not been announced. The [pricing page](https://jobabai.com/en/pricing) already compares what each plan includes.
+The [pricing page](https://jobabai.com/en/pricing) has the price of each plan and what it includes.
 
 </details>
 

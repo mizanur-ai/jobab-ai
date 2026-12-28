@@ -17,7 +17,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="../../assets/screenshots/bn/phone.webp"><img src="../../assets/screenshots/bn/phone.webp" alt="ফোনে: ফোনে ওয়েবসাইট, চ্যাট আর ড্যাশবোর্ড, দিনের ও রাতের রূপে।"></a><br><sub><b>ফোনে।</b> ফোনে ওয়েবসাইট, চ্যাট আর ড্যাশবোর্ড, দিনের ও রাতের রূপে। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
-<td width="50%" valign="top"><a href="../../assets/screenshots/bn/plans.webp"><img src="../../assets/screenshots/bn/plans.webp" alt="প্যাকেজ: মূল্য পাতায় কোন প্যাকেজে কী আছে, তার তুলনা। দাম এখনো জানানো হয়নি।"></a><br><sub><b>প্যাকেজ।</b> মূল্য পাতায় কোন প্যাকেজে কী আছে, তার তুলনা। দাম এখনো জানানো হয়নি।</sub></td>
+<td width="50%" valign="top"><a href="../../assets/screenshots/bn/plans.webp"><img src="../../assets/screenshots/bn/plans.webp" alt="প্যাকেজ: মূল্য পাতায় এক মাস থেকে এক বছরের দাম, আর কোন প্যাকেজে কী আছে তার তুলনা।"></a><br><sub><b>প্যাকেজ।</b> মূল্য পাতায় এক মাস থেকে এক বছরের দাম, আর কোন প্যাকেজে কী আছে তার তুলনা।</sub></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="../../assets/screenshots/bn/contact.webp"><img src="../../assets/screenshots/bn/contact.webp" alt="আগ্রহ জানানো: শুরুটা এখানে: কী বিক্রি করেন আর কোথায়, ছোট একটা ফর্মে লিখে পাঠানো।"></a><br><sub><b>আগ্রহ জানানো।</b> শুরুটা এখানে: কী বিক্রি করেন আর কোথায়, ছোট একটা ফর্মে লিখে পাঠানো।</sub></td>
@@ -32,12 +32,12 @@
 <td width="50%" valign="top"><a href="../../assets/screenshots/bn/demo.webp"><img src="../../assets/screenshots/bn/demo.webp" alt="নিজে চালিয়ে দেখার ডেমো: ডেমো পাতা। উত্তর দেওয়ার আগে জবাব কী কী মিলিয়ে দেখেছে, চ্যাটের পাশেই লেখা।"></a><br><sub><b>নিজে চালিয়ে দেখার ডেমো।</b> ডেমো পাতা। উত্তর দেওয়ার আগে জবাব কী কী মিলিয়ে দেখেছে, চ্যাটের পাশেই লেখা। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="../../assets/screenshots/bn/demo-order.webp"><img src="../../assets/screenshots/bn/demo-order.webp" alt="আগে বিল, রাজি হলে অর্ডার: গ্রাহক পুরো বিল দেখে রাজি হয়েছেন। অর্ডার লেখা হয়েছে তার পরেই।"></a><br><sub><b>আগে বিল, রাজি হলে অর্ডার।</b> গ্রাহক পুরো বিল দেখে রাজি হয়েছেন। অর্ডার লেখা হয়েছে তার পরেই। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
-<td width="50%" valign="top"><a href="../../assets/screenshots/bn/widget.webp"><img src="../../assets/screenshots/bn/widget.webp" alt="ওয়েবসাইটের চ্যাট: দোকানের নিজের পাতার কোনায় চ্যাট। গ্রাহক কোন পণ্য দেখছেন, সেটা তার জানা।"></a><br><sub><b>ওয়েবসাইটের চ্যাট।</b> দোকানের নিজের পাতার কোনায় চ্যাট। গ্রাহক কোন পণ্য দেখছেন, সেটা তার জানা। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
+<td width="50%" valign="top"><a href="../../assets/screenshots/bn/demo-order.webp"><img src="../../assets/screenshots/bn/demo-order.webp" alt="আগে বিল, রাজি হলে অর্ডার: কাস্টমার পুরো বিল দেখে রাজি হয়েছেন। অর্ডার লেখা হয়েছে তার পরেই।"></a><br><sub><b>আগে বিল, রাজি হলে অর্ডার।</b> কাস্টমার পুরো বিল দেখে রাজি হয়েছেন। অর্ডার লেখা হয়েছে তার পরেই। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
+<td width="50%" valign="top"><a href="../../assets/screenshots/bn/widget.webp"><img src="../../assets/screenshots/bn/widget.webp" alt="ওয়েবসাইটের চ্যাট: দোকানের নিজের পাতার কোনায় চ্যাট। কাস্টমার কোন পণ্য দেখছেন, সেটা তার জানা।"></a><br><sub><b>ওয়েবসাইটের চ্যাট।</b> দোকানের নিজের পাতার কোনায় চ্যাট। কাস্টমার কোন পণ্য দেখছেন, সেটা তার জানা। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
 </tr>
 </table>
 
-## গ্রাহক যেখানে লেখেন
+## কাস্টমার যেখানে লেখেন
 
 <table>
 <tr>
@@ -61,7 +61,7 @@
 <td width="50%" valign="top"><a href="../../assets/screenshots/bn/dashboard-conversations.webp"><img src="../../assets/screenshots/bn/dashboard-conversations.webp" alt="ড্যাশবোর্ড: আলাপ: কে লিখেছেন, কোথা থেকে, কোন পণ্য নিয়ে, আর শেষে কী হলো।"></a><br><sub><b>ড্যাশবোর্ড: আলাপ।</b> কে লিখেছেন, কোথা থেকে, কোন পণ্য নিয়ে, আর শেষে কী হলো। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="../../assets/screenshots/bn/dashboard-orders.webp"><img src="../../assets/screenshots/bn/dashboard-orders.webp" alt="ড্যাশবোর্ড: অর্ডারের অনুরোধ: গ্রাহক রাজি হয়েছেন এমন অনুরোধ। এক চাপেই সেটা অর্ডার হয়ে যায়।"></a><br><sub><b>ড্যাশবোর্ড: অর্ডারের অনুরোধ।</b> গ্রাহক রাজি হয়েছেন এমন অনুরোধ। এক চাপেই সেটা অর্ডার হয়ে যায়। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
+<td width="50%" valign="top"><a href="../../assets/screenshots/bn/dashboard-orders.webp"><img src="../../assets/screenshots/bn/dashboard-orders.webp" alt="ড্যাশবোর্ড: অর্ডারের অনুরোধ: কাস্টমার রাজি হয়েছেন এমন অনুরোধ। এক চাপেই সেটা অর্ডার হয়ে যায়।"></a><br><sub><b>ড্যাশবোর্ড: অর্ডারের অনুরোধ।</b> কাস্টমার রাজি হয়েছেন এমন অনুরোধ। এক চাপেই সেটা অর্ডার হয়ে যায়। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
 <td width="50%" valign="top"><a href="../../assets/screenshots/bn/dashboard-inbox.webp"><img src="../../assets/screenshots/bn/dashboard-inbox.webp" alt="ড্যাশবোর্ড: ইনবক্স: যাঁরা মানুষ চেয়েছেন, যাঁদের সাথে কথা চলছে, আর যাঁদের কাজ শেষ।"></a><br><sub><b>ড্যাশবোর্ড: ইনবক্স।</b> যাঁরা মানুষ চেয়েছেন, যাঁদের সাথে কথা চলছে, আর যাঁদের কাজ শেষ। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
 </tr>
 <tr>
@@ -70,7 +70,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="../../assets/screenshots/bn/dashboard-automation.webp"><img src="../../assets/screenshots/bn/dashboard-automation.webp" alt="ড্যাশবোর্ড: নিয়ম ও খবর: টিমের গ্রুপে কোন খবর যাবে, আর সহকারী নিজে থেকে কতটুকু করবে।"></a><br><sub><b>ড্যাশবোর্ড: নিয়ম ও খবর।</b> টিমের গ্রুপে কোন খবর যাবে, আর সহকারী নিজে থেকে কতটুকু করবে। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
-<td width="50%" valign="top"><a href="../../assets/screenshots/bn/businesses.webp"><img src="../../assets/screenshots/bn/businesses.webp" alt="কয়েকটা ব্যবসা: লগ ইন একটা, প্রতিটি ব্যবসার আলাদা ঘর: নিজের পণ্য, নিয়ম, টিম আর আলাপ।"></a><br><sub><b>কয়েকটা ব্যবসা।</b> লগ ইন একটা, প্রতিটি ব্যবসার আলাদা ঘর: নিজের পণ্য, নিয়ম, টিম আর আলাপ। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
+<td width="50%" valign="top"><a href="../../assets/screenshots/bn/businesses.webp"><img src="../../assets/screenshots/bn/businesses.webp" alt="কয়েকটা ব্যবসা: লগইন একটা, প্রতিটি ব্যবসার আলাদা ঘর: নিজের পণ্য, নিয়ম, টিম আর আলাপ।"></a><br><sub><b>কয়েকটা ব্যবসা।</b> লগইন একটা, প্রতিটি ব্যবসার আলাদা ঘর: নিজের পণ্য, নিয়ম, টিম আর আলাপ। <i>নমুনা তথ্য দিয়ে সাজানো ডেমো।</i></sub></td>
 </tr>
 </table>
 
