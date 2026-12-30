@@ -10,7 +10,7 @@ An AI assistant for online businesses. It answers customers from the shop's own 
 
 ### How do I begin?
 
-Play the customer in the [demo](https://jobabai.com/en/demo) first. Then [register your interest](https://jobabai.com/en/contact) and tell us what you sell and where. We look at your products and channels and say when and how you could begin. There is no self sign-up on the website.
+Play the customer in the [demo](https://jobabai.com/en/demo) first. Then [open an account](https://jobabai.com/en/register) with Google and write in your business name and products. The free trial needs no card. For now, AI replies start once you add an AI key of your own in your account. Questions go through the [contact form](https://jobabai.com/en/contact).
 
 ### What does it cost?
 

@@ -177,7 +177,7 @@ The full list: [What it changes for a business](docs/en/benefits.md)
 <details>
 <summary><b>How do I begin?</b></summary>
 
-Play the customer in the [demo](https://jobabai.com/en/demo) first. Then [register your interest](https://jobabai.com/en/contact) and tell us what you sell and where. We look at your products and channels and say when and how you could begin. There is no self sign-up on the website.
+Play the customer in the [demo](https://jobabai.com/en/demo) first. Then [open an account](https://jobabai.com/en/register) with Google and write in your business name and products. The free trial needs no card. For now, AI replies start once you add an AI key of your own in your account. Questions go through the [contact form](https://jobabai.com/en/contact).
 
 </details>
 
@@ -222,7 +222,7 @@ All questions: [Questions people ask](docs/en/faq.md)
 
 ## Getting started and contact
 
-Play the customer in the [interactive demo](https://jobabai.com/en/demo). If you like what you see, [register your interest](https://jobabai.com/en/contact) and tell us what you sell and where. We answer by phone or email and look at your shop first. There is no self sign-up on the website, and nobody will ask you for a password.
+Play the customer in the [interactive demo](https://jobabai.com/en/demo). If you like what you see, [open an account](https://jobabai.com/en/register) with Google and write in your business name and products. The free trial needs no card. For now, AI replies start once you add an AI key of your own in your account. Questions go through the [contact form](https://jobabai.com/en/contact).
 
 | | |
 |---|---|

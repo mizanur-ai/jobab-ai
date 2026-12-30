@@ -20,7 +20,7 @@ All pictures were taken in a browser from our own website, jobabai.com. The scre
 <td width="50%" valign="top"><a href="../../assets/screenshots/en/plans.webp"><img src="../../assets/screenshots/en/plans.webp" alt="Plans: The pricing page shows what each plan costs, for one month up to a year, and compares what it includes."></a><br><sub><b>Plans.</b> The pricing page shows what each plan costs, for one month up to a year, and compares what it includes.</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="../../assets/screenshots/en/contact.webp"><img src="../../assets/screenshots/en/contact.webp" alt="Registering interest: Where a business begins: a short form about what it sells and where."></a><br><sub><b>Registering interest.</b> Where a business begins: a short form about what it sells and where.</sub></td>
+<td width="50%" valign="top"><a href="../../assets/screenshots/en/contact.webp"><img src="../../assets/screenshots/en/contact.webp" alt="Writing to us: A short form for a question: what you sell and where."></a><br><sub><b>Writing to us.</b> A short form for a question: what you sell and where.</sub></td>
 </tr>
 </table>
 

@@ -20,7 +20,7 @@
 <td width="50%" valign="top"><a href="../../assets/screenshots/bn/plans.webp"><img src="../../assets/screenshots/bn/plans.webp" alt="প্যাকেজ: মূল্য পাতায় এক মাস থেকে এক বছরের দাম, আর কোন প্যাকেজে কী আছে তার তুলনা।"></a><br><sub><b>প্যাকেজ।</b> মূল্য পাতায় এক মাস থেকে এক বছরের দাম, আর কোন প্যাকেজে কী আছে তার তুলনা।</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="../../assets/screenshots/bn/contact.webp"><img src="../../assets/screenshots/bn/contact.webp" alt="আগ্রহ জানানো: শুরুটা এখানে: কী বিক্রি করেন আর কোথায়, ছোট একটা ফর্মে লিখে পাঠানো।"></a><br><sub><b>আগ্রহ জানানো।</b> শুরুটা এখানে: কী বিক্রি করেন আর কোথায়, ছোট একটা ফর্মে লিখে পাঠানো।</sub></td>
+<td width="50%" valign="top"><a href="../../assets/screenshots/bn/contact.webp"><img src="../../assets/screenshots/bn/contact.webp" alt="আমাদের লেখা: প্রশ্ন থাকলে: কী বিক্রি করেন আর কোথায়, ছোট একটা ফর্মে লিখে পাঠানো।"></a><br><sub><b>আমাদের লেখা।</b> প্রশ্ন থাকলে: কী বিক্রি করেন আর কোথায়, ছোট একটা ফর্মে লিখে পাঠানো।</sub></td>
 </tr>
 </table>
 
