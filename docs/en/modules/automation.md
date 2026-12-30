@@ -14,7 +14,7 @@ When everything makes a sound, nobody looks any more. When nothing does, an orde
 
 ## How it works
 
-1. A rule is one sentence, the way you would tell a colleague.
+1. You choose when it happens, on what condition and what follows, and the rule reads as one sentence.
 2. You choose which events are worth an alert.
 3. Alerts go to your team's group on Telegram.
 4. You also decide what the assistant may do alone and what it only prepares for you.
@@ -29,7 +29,7 @@ When everything makes a sound, nobody looks any more. When nothing does, an orde
 
 ## An example
 
-> “When someone wants to change a size, tell the group.” A minute later: “Tanvir, from the website: I'd like to change the size.” Tarek writes: “I've got this one.”
+> The rule reads: “When a customer wants a person, tell the group.” Later the group gets: “A customer wants a person. From the website chat.” Tarek writes: “I've got this one.”
 
 ## Who it is for
 
